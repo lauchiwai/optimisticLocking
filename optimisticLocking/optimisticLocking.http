@@ -1,0 +1,6 @@
+@optimisticLocking_HostAddress = http://localhost:5227
+
+GET {{optimisticLocking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
